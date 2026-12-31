@@ -1,0 +1,22 @@
+# Python bytecode and local virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated datasets, models, and reports
+data/ml-latest-small/
+data/processed_*.csv
+models/*.pkl
+images/*.png
+images/.matplotlib/
+
+# Streamlit and editor settings
+.streamlit/secrets.toml
+.env
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
