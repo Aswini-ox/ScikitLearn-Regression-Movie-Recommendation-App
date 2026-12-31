@@ -252,12 +252,13 @@ Example:
 - Cloud Deployment (Render, Streamlit Cloud, Railway)
 
 ---
-
 # 👩‍💻 Author
 
-**Disha Tripathy**
+**Aswini R I**
 
-GitHub: https://github.com/Dish-103
+GitHub: [Aswini-ox](https://github.com/Aswini-ox)
+
+Project: [ScikitLearn-Regression-Movie-Recommendation-App](https://github.com/Aswini-ox/ScikitLearn-Regression-Movie-Recommendation-App)
 
 ---
 
